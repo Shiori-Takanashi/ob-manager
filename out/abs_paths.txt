@@ -1,0 +1,6 @@
+/mnt/c/Users/ns69a/Documents/Obsidians/Python/No02_Intermediate/Generator/Lesson_Content.md
+/mnt/c/Users/ns69a/Documents/Obsidians/Python/No02_Intermediate/Generator/Lesson_Index.md
+/mnt/c/Users/ns69a/Documents/Obsidians/Python/No02_Intermediate/Generator/Lesson_Part01.md
+/mnt/c/Users/ns69a/Documents/Obsidians/Python/No02_Intermediate/Generator/Lesson_Part02.md
+/mnt/c/Users/ns69a/Documents/Obsidians/Python/No02_Intermediate/Generator/Lesson_Part03.md
+/mnt/c/Users/ns69a/Documents/Obsidians/Python/No02_Intermediate/Generator/Lesson_Part04.md
