@@ -1,0 +1,85 @@
+.
+├── README.md
+├── config
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-311.pyc
+│   │   ├── emojis.cpython-311.pyc
+│   │   ├── mojis.cpython-311.pyc
+│   │   ├── paths.cpython-311.pyc
+│   │   ├── settings.cpython-311.pyc
+│   │   └── vaults.cpython-311.pyc
+│   └── settings.py
+├── pyproject.toml
+├── rules
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-311.pyc
+│   │   └── heading.cpython-311.pyc
+│   ├── head_v01.py
+│   └── rule_of_docker.py
+├── scratch
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-311.pyc
+│   │   ├── gen01.cpython-311.pyc
+│   │   ├── load01.cpython-311.pyc
+│   │   └── section01.cpython-311.pyc
+│   └── run.py
+├── scripts
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-311.pyc
+│   │   ├── collect_files.cpython-311.pyc
+│   │   ├── filter.cpython-311.pyc
+│   │   ├── finder.cpython-311.pyc
+│   │   ├── finders.cpython-311.pyc
+│   │   ├── generate_articles.cpython-311.pyc
+│   │   ├── generate_categories.cpython-311.pyc
+│   │   ├── load_content.cpython-311.pyc
+│   │   ├── loader.cpython-311.pyc
+│   │   ├── outputer.cpython-311.pyc
+│   │   ├── renamer.cpython-311.pyc
+│   │   ├── searcher.cpython-311.pyc
+│   │   ├── transformer.cpython-311.pyc
+│   │   ├── write_file.cpython-311.pyc
+│   │   └── writer.cpython-311.pyc
+│   ├── filter.py
+│   ├── finder.py
+│   ├── loader.py
+│   ├── renamer.py
+│   ├── searcher.py
+│   ├── transformer.py
+│   └── writer.py
+├── source
+│   └── dev_output_file.md
+├── src
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-311.pyc
+│   │   ├── collect_files.cpython-311.pyc
+│   │   ├── generators.cpython-311.pyc
+│   │   ├── io.cpython-311.pyc
+│   │   ├── run.cpython-311.pyc
+│   │   └── transformer.cpython-311.pyc
+│   └── legacy
+├── tests
+│   ├── __init__.py
+│   └── __pycache__
+│       ├── __init__.cpython-311.pyc
+│       ├── test_heading.cpython-311-pytest-8.4.2.pyc
+│       ├── test_load_content.cpython-311-pytest-8.4.2.pyc
+│       └── test_paths.cpython-311-pytest-8.4.2.pyc
+├── tree.text
+├── utils
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-311.pyc
+│   │   ├── convert_path.cpython-311.pyc
+│   │   ├── converter.cpython-311.pyc
+│   │   └── root.cpython-311.pyc
+│   ├── converter.py
+│   └── root.py
+└── uv.lock
+
+17 directories, 66 files

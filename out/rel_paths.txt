@@ -1,6 +1,0 @@
-Lesson_Content.md
-Lesson_Index.md
-Lesson_Part01.md
-Lesson_Part02.md
-Lesson_Part03.md
-Lesson_Part04.md
